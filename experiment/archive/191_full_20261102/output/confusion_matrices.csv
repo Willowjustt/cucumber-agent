@@ -1,0 +1,36 @@
+﻿=== A组 混淆矩阵 ===
+真值\预测,Anthracnose,Bacterial Wilt,Belly Rot,Downy Mildew,Fresh Cucumber,Fresh Leaf,Gummy Stem Blight,Pythium Fruit Rot,__unclassified__
+Anthracnose,19,1,0,1,0,0,2,0,0
+Bacterial Wilt,1,22,0,0,0,0,1,0,0
+Belly Rot,0,0,24,0,0,0,0,0,0
+Downy Mildew,1,0,0,20,0,3,0,0,0
+Fresh Cucumber,0,0,1,0,23,0,0,0,0
+Fresh Leaf,0,1,0,0,0,23,0,0,0
+Gummy Stem Blight,0,0,0,0,0,1,23,0,0
+Pythium Fruit Rot,0,0,2,0,0,0,0,22,0
+__unclassified__,0,0,0,0,0,0,0,0,0
+
+=== B组 混淆矩阵 ===
+真值\预测,Anthracnose,Bacterial Wilt,Belly Rot,Downy Mildew,Fresh Cucumber,Fresh Leaf,Gummy Stem Blight,Pythium Fruit Rot,__unclassified__
+Anthracnose,5,0,0,15,0,3,0,0,0
+Bacterial Wilt,0,11,0,9,0,0,1,0,3
+Belly Rot,4,0,16,0,2,0,0,0,2
+Downy Mildew,1,0,0,23,0,0,0,0,0
+Fresh Cucumber,0,0,0,0,24,0,0,0,0
+Fresh Leaf,0,0,0,2,0,22,0,0,0
+Gummy Stem Blight,0,0,0,23,0,0,1,0,0
+Pythium Fruit Rot,0,0,1,0,0,0,0,23,0
+__unclassified__,0,0,0,0,0,0,0,0,0
+
+=== C组 混淆矩阵 ===
+真值\预测,Anthracnose,Bacterial Wilt,Belly Rot,Downy Mildew,Fresh Cucumber,Fresh Leaf,Gummy Stem Blight,Pythium Fruit Rot,__unclassified__
+Anthracnose,18,1,0,2,0,0,2,0,0
+Bacterial Wilt,1,21,0,0,0,0,2,0,0
+Belly Rot,0,0,24,0,0,0,0,0,0
+Downy Mildew,1,0,0,21,0,2,0,0,0
+Fresh Cucumber,0,0,0,0,24,0,0,0,0
+Fresh Leaf,0,0,0,0,0,24,0,0,0
+Gummy Stem Blight,0,0,0,4,0,0,17,0,3
+Pythium Fruit Rot,0,0,2,0,0,0,0,22,0
+__unclassified__,0,0,0,0,0,0,0,0,0
+

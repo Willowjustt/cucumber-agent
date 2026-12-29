@@ -1,0 +1,36 @@
+{
+  "python": "3.11.16 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:36:16) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "ultralytics": "8.4.150",
+  "torch": "2.14.0+cpu",
+  "data": "D:\\Cucumber Disease Recognition Dataset\\Original Image\\cucumber_cls_20260927_185715_249712",
+  "manifest_sha256": "e2cb24dfa5d989a57baf8cb87258a9c560dd65ed547eba48ea11da1a02f38c15",
+  "variant": "crosslevel_p3_p5",
+  "starting_weights": "official yolo11n-cls.pt, not a previous experiment best.pt",
+  "seed": 44,
+  "imgsz": 480,
+  "erasing": 0.4,
+  "note": "Validation only. Pooled P3/P5 feature concatenation experiment; no claim of novelty or proven mechanism.",
+  "parameters": 1542376,
+  "modification": {
+    "source_layers": [
+      4,
+      9
+    ],
+    "source_strides": [
+      8,
+      32
+    ],
+    "fusion": "GAP(P3) concatenated with original-head pooled deep features",
+    "vector_dimensions": [
+      128,
+      1280
+    ],
+    "classifier_input": 1408,
+    "added_parameters": 1024,
+    "cbam": false,
+    "parallel_multiscale": false,
+    "initialization": "retain original head deep columns and bias; random shallow columns",
+    "note": "Pooled cross-level baseline; no explicit spatial alignment or lesion localization. Load saved .pt with companion module."
+  }
+}

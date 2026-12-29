@@ -1,0 +1,169 @@
+{
+  "scope": "Only the three included existing validation demo images; not a validation/test-set evaluation.",
+  "checkpoint_sha256": "a212ebe3819da6ff2a799c0c7b81b7cda9589b8fae9c299cf776b77adc15b1a0",
+  "torch": "2.14.0+cpu",
+  "threads": 2,
+  "interop_threads": 1,
+  "device": "cpu",
+  "dtype": "float32",
+  "transform": "Compose(\n    Resize(size=480, interpolation=bilinear, max_size=None, antialias=True)\n    CenterCrop(size=(480, 480))\n    ToTensor()\n    Normalize(mean=tensor([0., 0., 0.]), std=tensor([1., 1., 1.]))\n)",
+  "all_exact_match": true,
+  "samples": [
+    {
+      "image": "sample_0.jpg",
+      "reference_probabilities": [
+        2.7738851713365875e-06,
+        1.2862044762584901e-09,
+        6.2165148584369945e-09,
+        1.2730455978271493e-07,
+        1.8639818577526057e-09,
+        0.9999969005584717,
+        2.5225685362784134e-07,
+        6.023264569401943e-13
+      ],
+      "adapter_result": {
+        "label": "Fresh Leaf",
+        "confidence": 0.9999969005584717,
+        "topk": [
+          {
+            "label": "Fresh Leaf",
+            "probability": 0.9999969005584717
+          },
+          {
+            "label": "Anthracnose",
+            "probability": 2.7738851713365875e-06
+          },
+          {
+            "label": "Gummy Stem Blight",
+            "probability": 2.5225685362784134e-07
+          }
+        ],
+        "classes": [
+          "Anthracnose",
+          "Bacterial Wilt",
+          "Belly Rot",
+          "Downy Mildew",
+          "Fresh Cucumber",
+          "Fresh Leaf",
+          "Gummy Stem Blight",
+          "Pythium Fruit Rot"
+        ],
+        "probabilities": [
+          2.7738851713365875e-06,
+          1.2862044762584901e-09,
+          6.2165148584369945e-09,
+          1.2730455978271493e-07,
+          1.8639818577526057e-09,
+          0.9999969005584717,
+          2.5225685362784134e-07,
+          6.023264569401943e-13
+        ]
+      },
+      "max_abs_difference": 0.0
+    },
+    {
+      "image": "sample_1.jpg",
+      "reference_probabilities": [
+        0.9940013289451599,
+        3.7882124161114916e-05,
+        2.983718877658248e-05,
+        0.0009993792045861483,
+        9.468945449953026e-07,
+        1.6867958265720517e-06,
+        0.004842622671276331,
+        8.62053784658201e-05
+      ],
+      "adapter_result": {
+        "label": "Anthracnose",
+        "confidence": 0.9940013289451599,
+        "topk": [
+          {
+            "label": "Anthracnose",
+            "probability": 0.9940013289451599
+          },
+          {
+            "label": "Gummy Stem Blight",
+            "probability": 0.004842622671276331
+          },
+          {
+            "label": "Downy Mildew",
+            "probability": 0.0009993792045861483
+          }
+        ],
+        "classes": [
+          "Anthracnose",
+          "Bacterial Wilt",
+          "Belly Rot",
+          "Downy Mildew",
+          "Fresh Cucumber",
+          "Fresh Leaf",
+          "Gummy Stem Blight",
+          "Pythium Fruit Rot"
+        ],
+        "probabilities": [
+          0.9940013289451599,
+          3.7882124161114916e-05,
+          2.983718877658248e-05,
+          0.0009993792045861483,
+          9.468945449953026e-07,
+          1.6867958265720517e-06,
+          0.004842622671276331,
+          8.62053784658201e-05
+        ]
+      },
+      "max_abs_difference": 0.0
+    },
+    {
+      "image": "sample_2.jpg",
+      "reference_probabilities": [
+        0.04431075230240822,
+        1.0560223927313928e-05,
+        7.051326974760741e-05,
+        0.016854435205459595,
+        3.6778394132852554e-05,
+        0.9382901787757874,
+        0.0004261712310835719,
+        5.479890887727379e-07
+      ],
+      "adapter_result": {
+        "label": "Fresh Leaf",
+        "confidence": 0.9382901787757874,
+        "topk": [
+          {
+            "label": "Fresh Leaf",
+            "probability": 0.9382901787757874
+          },
+          {
+            "label": "Anthracnose",
+            "probability": 0.04431075230240822
+          },
+          {
+            "label": "Downy Mildew",
+            "probability": 0.016854435205459595
+          }
+        ],
+        "classes": [
+          "Anthracnose",
+          "Bacterial Wilt",
+          "Belly Rot",
+          "Downy Mildew",
+          "Fresh Cucumber",
+          "Fresh Leaf",
+          "Gummy Stem Blight",
+          "Pythium Fruit Rot"
+        ],
+        "probabilities": [
+          0.04431075230240822,
+          1.0560223927313928e-05,
+          7.051326974760741e-05,
+          0.016854435205459595,
+          3.6778394132852554e-05,
+          0.9382901787757874,
+          0.0004261712310835719,
+          5.479890887727379e-07
+        ]
+      },
+      "max_abs_difference": 0.0
+    }
+  ]
+}

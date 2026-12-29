@@ -1,0 +1,40 @@
+{
+  "model": "CrossLevel480_seed44",
+  "checkpoint": "best.pt",
+  "sha256": "a212ebe3819da6ff2a799c0c7b81b7cda9589b8fae9c299cf776b77adc15b1a0",
+  "parameters": 1542376,
+  "input_size": 480,
+  "classes": [
+    "Anthracnose",
+    "Bacterial Wilt",
+    "Belly Rot",
+    "Downy Mildew",
+    "Fresh Cucumber",
+    "Fresh Leaf",
+    "Gummy Stem Blight",
+    "Pythium Fruit Rot"
+  ],
+  "validation": {
+    "correct": 181,
+    "total": 192,
+    "accuracy": 0.9427083333333334
+  },
+  "archived_test": {
+    "correct": 176,
+    "total": 191,
+    "accuracy": 0.9214659685863874
+  },
+  "historical_training_log_peak": {
+    "epoch": 28,
+    "correct": 182,
+    "total": 192,
+    "note": "原日志峰值，不是提交权重复测结果"
+  },
+  "retraining_20261024": {
+    "best_epoch": 28,
+    "stopped_epoch": 43,
+    "validation_accuracy": 0.9427083333333334,
+    "threads": 4
+  },
+  "validation_preprocessing": "Resize(480), CenterCrop(480), ToTensor, Normalize(mean=0,std=1)"
+}

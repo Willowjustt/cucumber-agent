@@ -1,0 +1,26 @@
+﻿青叶 Agent 工程源码说明（2026-11-08）
+
+先阅读同目录“使用说明.txt”。本目录保留应用源码、分类权重、依赖说明和历史对照实验结果。
+
+app/main.py：上传、分类、会话、问答、导出与反馈接口。
+app/agent.py、chat.py、tools/：上下文管理、DeepSeek 调用、检索/追问工具。
+app/db.py、retrieval.py：SQLite/FTS5、会话与反馈存储、资料及来源结构化输出。
+app/export.py：含图 HTML .xls、纯文本 .csv、关联图片目录导出。
+static/index.html：电脑与手机单页界面、来源卡片、可点击引用、反馈与工具记录。
+static/experiment_summary.html：既有对照实验摘要页面。
+data/diseases.json：八类别资料；目前三病害条目有核实来源字段，其余尚待完善。
+legacy_model/：既有模型资产、推理适配器、类别映射及样例。保持原文件未修改。
+experiment/output/：191 张对照结果、指标、逐样本记录；archive/ 为原实验归档。
+docs/llm_config.md：API 参数说明；真实密钥不随包提交。
+DEVLOG.md：原开发记录；本次材料整理及测试预期维护另行追加说明。
+
+当前离线检查（在临时副本运行，避免污染自己的会话数据）：
+python -X utf8 -m app.test_sources
+python -X utf8 -m app.test_mobile
+来源 49 项与手机结构 43 项是不同层次的检查，不合称端到端测试。
+app/test_e2e.py 保留历史测试，旧 CSV 导出假设已与现行 .xls 接口不同，不作为本版通过证明。
+app/test_phase2.py、app/test_llm.py、experiment/run_group_bc.py 会使用真实 API，未经费用确认不要运行。
+实验路径保留作者历史配置，其他电脑复跑前需核对本地数据路径；本包不附全部 191 张原始测试图，不应宣称在任意电脑解压即能重跑全部实验。
+
+本次未改模型、应用业务逻辑或实验结果，仅修正 app/test_sources.py 的两条过时预期，文档与媒体同步见根目录更新说明。
+常规 Agent 不上传图片给大模型；历史 B/C 视觉对照实验曾经授权发送图片，二者不同。

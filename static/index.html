@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>黄瓜病害辅助识别 Agent</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { overflow-x: hidden; }
+  body { margin: 0; font-family: "Microsoft YaHei", system-ui, sans-serif; background: #f5f7fa; color: #222; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 64px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #888; font-size: 13px; margin-bottom: 16px; }
+  .card { background: #fff; border: 1px solid #e6e8eb; border-radius: 10px; padding: 16px; margin-bottom: 14px; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  input[type=file] { flex: 1 1 220px; }
+  button { padding: 8px 18px; border: 0; border-radius: 8px; background: #2f7d46; color: #fff; font-size: 14px; cursor: pointer; }
+  button:disabled { background: #9bb; cursor: not-allowed; }
+  button.ghost { background: #fff; color: #2f7d46; border: 1px solid #2f7d46; }
+  button.warn { background: #fff; color: #c0392b; border: 1px solid #c0392b; font-size: 13px; padding: 4px 12px; }
+  #preview { max-width: 100%; max-height: 280px; margin-top: 10px; border-radius: 8px; display: none; }
+  .err { color: #c0392b; font-size: 13px; margin-top: 8px; min-height: 18px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .badge.model { background: #e3f2fd; color: #1565c0; }
+  .badge.assistant { background: #e8f5ee; color: #2f7d46; }
+  .top1 { font-size: 20px; font-weight: 700; }
+  .top1 .cn { color: #1565c0; }
+  .top1 .pct { color: #666; font-size: 14px; font-weight: 400; margin-left: 8px; }
+  .hint { color: #b9770e; font-size: 12px; margin-top: 6px; }
+  .topk-item { margin: 8px 0; }
+  .topk-item .name { font-size: 14px; }
+  .bar { height: 8px; background: #eee; border-radius: 4px; overflow: hidden; margin-top: 3px; }
+  .bar > i { display: block; height: 100%; background: #1565c0; }
+  .muted { color: #999; font-size: 12px; }
+  .chat { max-height: 520px; overflow-y: auto; }
+  .msg { margin: 8px 0; padding: 10px 12px; border-radius: 8px; font-size: 14px; line-height: 1.6; word-break: break-word; }
+  .msg.user { background: #e8f5ee; }
+  .msg.bot { background: #f0f2f5; }
+  .msg .who { font-size: 12px; color: #888; margin-bottom: 4px; }
+  .msg h2 { font-size: 17px; margin: 8px 0 4px; }
+  .msg h3 { font-size: 15px; margin: 8px 0 4px; }
+  .msg h4 { font-size: 14px; margin: 6px 0 3px; }
+  .msg strong { color: #2f7d46; }
+  .msg table { border-collapse: collapse; margin: 6px 0; font-size: 13px; width: 100%; }
+  .msg th, .msg td { border: 1px solid #ccc; padding: 3px 8px; word-break: break-all; }
+  .msg th { background: #eef3ee; }
+  .msg ul { margin: 4px 0; padding-left: 20px; }
+  .input-row { display: flex; gap: 8px; margin-top: 10px; }
+  .input-row textarea { flex: 1; resize: vertical; min-height: 44px; padding: 8px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  .tool-log { margin-top: 8px; border-top: 1px dashed #ddd; padding-top: 8px; }
+  .tool-log .title { font-size: 12px; color: #888; margin-bottom: 4px; }
+  .tool-item { font-size: 12px; color: #555; margin: 3px 0; display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+  .tool-item .icon { font-weight: 700; }
+  .tool-item .icon.ok { color: #2f7d46; }
+  .tool-item .icon.fail { color: #c0392b; }
+  .tool-item .label { font-weight: 600; }
+  .tool-item .detail { color: #777; flex: 1 1 120px; min-width: 0; word-break: break-all; }
+  .tool-item .dur { color: #aaa; margin-left: auto; }
+  .flag-box { margin-top: 10px; padding: 10px; background: #fff3e0; border: 1px solid #ffe0b2; border-radius: 8px; font-size: 13px; color: #e65100; display: none; }
+  .flag-box b { color: #c0392b; }
+  .msg.bot { display: flex; gap: 12px; align-items: flex-start; }
+  .msg.bot > .content { flex: 1 1 auto; min-width: 0; }
+  .sources-wrap { flex: 0 0 240px; font-size: 12px; }
+  .sources-wrap .src-title { font-size: 12px; color: #888; margin-bottom: 4px; font-weight: 600; }
+  .src-card { background: #fafbfc; border: 1px solid #e6e8eb; border-radius: 6px; padding: 8px; margin-bottom: 6px; transition: outline 0.2s; }
+  .src-card .src-num { display: inline-block; background: #1565c0; color: #fff; font-size: 11px; width: 18px; height: 18px; line-height: 18px; text-align: center; border-radius: 3px; margin-right: 4px; vertical-align: middle; }
+  .src-card .src-name { font-weight: 600; color: #333; font-size: 12px; }
+  .src-card .src-org { color: #999; font-size: 11px; margin: 2px 0; }
+  .src-card .src-excerpt { color: #555; font-size: 11px; line-height: 1.5; margin: 4px 0; border-left: 2px solid #ddd; padding-left: 6px; }
+  .src-card .src-link { color: #1565c0; text-decoration: none; font-size: 11px; }
+  .src-card .src-link:hover { text-decoration: underline; }
+  .src-card .src-unverified { color: #b9770e; font-size: 11px; }
+  .src-card.related { background: #f5f5f5; border-style: dashed; }
+  .sources-wrap .related-title { font-size: 11px; color: #aaa; margin: 8px 0 4px; }
+  .src-toggle { display: none; font-size: 12px; color: #1565c0; cursor: pointer; margin-bottom: 4px; }
+  .cite-ref { font-size: 0.72em; vertical-align: super; color: #1565c0; font-weight: 600; margin-left: 1px; cursor: pointer; }
+  .mobile-upload { display: none; }
+  .lan-guide summary { font-size: 14px; font-weight: 600; cursor: pointer; color: #1565c0; }
+  .lan-guide ol { font-size: 13px; color: #555; line-height: 1.8; padding-left: 20px; margin: 8px 0; }
+  .lan-guide code { background: #eef; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+  @media (max-width: 640px) {
+    .wrap { padding: 12px 10px 12px; }
+    h1 { font-size: 18px; }
+    .sub { font-size: 12px; margin-bottom: 10px; }
+    .card { padding: 12px; margin-bottom: 10px; }
+    .upload-row { display: none; }
+    .mobile-upload { display: flex; gap: 8px; }
+    .mobile-upload button { flex: 1; min-height: 48px; font-size: 15px; }
+    button { min-height: 44px; }
+    button.warn { min-height: 36px; }
+    #preview { max-height: 200px; }
+    .top1 { font-size: 18px; }
+    .chat { max-height: none; overflow: visible; }
+    .msg { font-size: 14px; padding: 10px; }
+    .msg table { font-size: 12px; }
+    .msg th, .msg td { padding: 2px 5px; }
+    .input-row { position: sticky; bottom: 0; background: #fff; padding: 10px 0; z-index: 10; box-shadow: 0 -2px 8px rgba(0,0,0,0.06); border-radius: 8px; margin-top: 8px; }
+    .input-row textarea { min-height: 48px; font-size: 16px; }
+    .input-row button { min-height: 48px; padding: 8px 20px; }
+    .msg.bot { flex-direction: column; }
+    .sources-wrap { flex: 1 1 auto; }
+    .sources-wrap .src-cards { display: none; }
+    .sources-wrap.expanded .src-cards { display: block; }
+    .src-toggle { display: inline; padding: 6px 0; }
+    .src-card { padding: 10px; }
+    .src-card .src-excerpt { font-size: 12px; }
+    .flag-box textarea { font-size: 16px; }
+    .flag-box button { min-height: 44px; }
+    .tool-item { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>黄瓜病害辅助识别 Agent</h1>
+  <div class="sub">图片初筛辅助 · 上传黄瓜图片，识别病害并问答，可导出记录</div>
+
+  <div class="card">
+    <div class="row upload-row">
+      <input type="file" id="file" accept="image/jpeg,image/png,image/webp">
+      <button id="btnUpload" disabled>上传并识别</button>
+      <button id="btnExport" class="ghost" disabled>导出CSV</button>
+    </div>
+    <div class="row mobile-upload">
+      <button id="btnCamera" class="ghost">📷 拍照</button>
+      <button id="btnAlbum" class="ghost">🖼️ 相册</button>
+      <button id="btnExportM" class="ghost" disabled>导出</button>
+    </div>
+    <input type="file" id="fileCamera" accept="image/jpeg,image/png,image/webp" capture="environment" style="display:none">
+    <input type="file" id="fileAlbum" accept="image/jpeg,image/png,image/webp" style="display:none">
+    <img id="preview" alt="预览">
+    <div class="err" id="err"></div>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none">
+    <span class="badge model">模型预测</span>
+    <div class="top1" id="top1"></div>
+    <div class="hint" id="hint"></div>
+    <hr style="border:0;border-top:1px solid #eee;margin:12px 0">
+    <div id="topk"></div>
+    <button class="warn" id="btnFlag" style="margin-top:10px">结果不对？</button>
+    <div class="flag-box" id="flagBox">
+      <b>如对识别结果有疑问，请描述原因并提交：</b><br>
+      <textarea id="flagReason" placeholder="例如：叶片有明显斑点但判为健康；怀疑是其他病害想进一步核实…" style="width:100%;height:60px;margin:8px 0;border:1px solid #ccc;border-radius:4px;padding:6px;font-size:13px"></textarea>
+      <button id="btnFlagSubmit" style="padding:6px 18px;background:#ff9800;color:#fff;border:none;border-radius:4px;cursor:pointer">提交反馈</button>
+      <span id="flagStatus" style="margin-left:10px;font-size:13px"></span>
+      <hr style="border:0;border-top:1px solid #eee;margin:8px 0">
+      <b>同时建议：</b><br>
+      1. 重新拍摄清晰照片（正面、背面、多角度，注意光线）<br>
+      2. 由农技人员人工复核确认<br>
+      <span class="muted">原分类结果保留不变，反馈仅标记为"待人工复核"，不自动修改预测或用于训练。</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="chat" id="chat"></div>
+    <div class="input-row">
+      <textarea id="text" placeholder="输入问题，如：这种病怎么防治？"></textarea>
+      <button id="btnSend">发送</button>
+    </div>
+  </div>
+
+  <details class="card lan-guide">
+    <summary>📱 手机访问说明（同一Wi-Fi下）</summary>
+    <ol>
+      <li>电脑和手机连接<strong>同一Wi-Fi</strong></li>
+      <li>在电脑上双击 <code>start.cmd</code> 启动服务，等待"Application startup complete."</li>
+      <li>查看电脑IP：打开命令提示符输入 <code>ipconfig</code>，找到"IPv4 地址"（如 <code>192.168.1.100</code>）</li>
+      <li>在手机浏览器地址栏输入：<code>http://电脑IP:8765</code>（如 <code>http://192.168.1.100:8765</code>）</li>
+      <li>手机即可拍照上传、识别病害、问答、反馈和导出记录</li>
+    </ol>
+    <p class="muted">仅用于局域网测试，不开放公网。服务绑定 0.0.0.0:8765，同一Wi-Fi下可访问。</p>
+  </details>
+</div>
+<script>
+let sessionId = null;
+let currentPredict = null;
+const fileInput = document.getElementById('file');
+const btnUpload = document.getElementById('btnUpload');
+const btnExport = document.getElementById('btnExport');
+const btnExportM = document.getElementById('btnExportM');
+const btnSend = document.getElementById('btnSend');
+const btnFlag = document.getElementById('btnFlag');
+const preview = document.getElementById('preview');
+const err = document.getElementById('err');
+const resultCard = document.getElementById('resultCard');
+const chatEl = document.getElementById('chat');
+const textEl = document.getElementById('text');
+const flagBox = document.getElementById('flagBox');
+
+async function init() {
+  try {
+    const r = await fetch('/api/session', { method: 'POST' });
+    const d = await r.json();
+    sessionId = d.session_id;
+    btnExport.disabled = false;
+    btnExportM.disabled = false;
+  } catch (e) { err.textContent = '创建会话失败'; }
+}
+
+fileInput.addEventListener('change', () => {
+  const f = fileInput.files[0];
+  if (f) { preview.src = URL.createObjectURL(f); preview.style.display = 'block'; btnUpload.disabled = false; }
+  else { preview.style.display = 'none'; btnUpload.disabled = true; }
+});
+
+async function uploadFile(f) {
+  if (!f) return;
+  err.textContent = '';
+  flagBox.style.display = 'none';
+  preview.src = URL.createObjectURL(f);
+  preview.style.display = 'block';
+  addMsg('user', '【上传图片】请识别图片中的黄瓜病害并给出说明。');
+  addMsg('bot', '⏳ 正在上传图片并识别…（模型推理+资料检索可能需要数秒）');
+  const fd = new FormData();
+  fd.append('session_id', sessionId);
+  fd.append('text', '请识别图片中的黄瓜病害并给出说明。');
+  fd.append('file', f);
+  try {
+    const r = await fetch('/api/chat', { method: 'POST', body: fd });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || '失败');
+    chatEl.lastChild.remove();
+    if (d.classify_render) {
+      if (d.image_id) d.classify_render.image = d.image_id;
+      renderClassify(d.classify_render);
+    }
+    addMsg('bot', d.reply, d.tool_log, d.sources);
+  } catch (e) {
+    if (chatEl.lastChild) chatEl.lastChild.remove();
+    err.textContent = e.message;
+    addMsg('bot', '出错：' + e.message);
+  }
+}
+
+btnUpload.addEventListener('click', async () => {
+  const f = fileInput.files[0];
+  if (!f) return;
+  btnUpload.disabled = true;
+  await uploadFile(f);
+  btnUpload.disabled = false;
+});
+
+document.getElementById('btnCamera').addEventListener('click', () => {
+  document.getElementById('fileCamera').click();
+});
+
+document.getElementById('btnAlbum').addEventListener('click', () => {
+  document.getElementById('fileAlbum').click();
+});
+
+document.getElementById('fileCamera').addEventListener('change', () => {
+  const f = document.getElementById('fileCamera').files[0];
+  if (f) uploadFile(f);
+});
+
+document.getElementById('fileAlbum').addEventListener('change', () => {
+  const f = document.getElementById('fileAlbum').files[0];
+  if (f) uploadFile(f);
+});
+
+btnSend.addEventListener('click', async () => {
+  const t = textEl.value.trim();
+  if (!t) return;
+  btnSend.disabled = true;
+  addMsg('user', t);
+  textEl.value = '';
+  addMsg('bot', '思考中…');
+  try {
+    const fd = new FormData();
+    fd.append('session_id', sessionId);
+    fd.append('text', t);
+    const r = await fetch('/api/chat', { method: 'POST', body: fd });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || '失败');
+    chatEl.lastChild.remove();
+    addMsg('bot', d.reply, d.tool_log, d.sources);
+  } catch (e) {
+    if (chatEl.lastChild) chatEl.lastChild.remove();
+    addMsg('bot', '出错：' + e.message);
+  } finally { btnSend.disabled = false; }
+});
+
+function doExport() {
+  window.location.href = '/api/export?session_id=' + sessionId;
+}
+btnExport.addEventListener('click', doExport);
+btnExportM.addEventListener('click', doExport);
+
+btnFlag.addEventListener('click', () => {
+  flagBox.style.display = flagBox.style.display === 'none' ? 'block' : 'none';
+});
+
+document.getElementById('btnFlagSubmit').addEventListener('click', async () => {
+  if (!currentPredict) { document.getElementById('flagStatus').textContent = '请先上传图片进行识别'; return; }
+  const reason = document.getElementById('flagReason').value.trim();
+  if (!reason) { document.getElementById('flagStatus').textContent = '请输入反馈原因'; return; }
+  const statusEl = document.getElementById('flagStatus');
+  const btn = document.getElementById('btnFlagSubmit');
+  btn.disabled = true;
+  statusEl.textContent = '提交中…';
+  statusEl.style.color = '#666';
+  try {
+    const fd = new FormData();
+    fd.append('session_id', sessionId);
+    fd.append('image_id', currentPredict.image || '');
+    fd.append('predicted_label', currentPredict.label);
+    fd.append('predicted_label_cn', currentPredict.label_cn);
+    fd.append('confidence', currentPredict.confidence);
+    fd.append('reason', reason);
+    const r = await fetch('/api/feedback', { method: 'POST', body: fd });
+    const d = await r.json();
+    if (d.ok) {
+      statusEl.textContent = '✓ 已记录';
+      statusEl.style.color = '#4CAF50';
+      document.getElementById('flagReason').value = '';
+      addMsg('user', '【反馈异常】' + reason);
+      addMsg('bot', '反馈已记录，标记为"待人工复核"。\n\n原预测结果保留不变，反馈不会自动修改预测或用于训练。\n\n**建议：**\n- 重新拍摄清晰照片（正面、背面、多角度）\n- 由农技人员人工复核确认');
+    } else {
+      statusEl.textContent = '✗ ' + (d.message || '保存失败');
+      statusEl.style.color = '#f44336';
+    }
+  } catch (e) {
+    statusEl.textContent = '✗ 网络错误：' + e.message;
+    statusEl.style.color = '#f44336';
+  } finally { btn.disabled = false; }
+});
+
+function addMsg(who, text, toolLog, sources) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + (who === 'user' ? 'user' : 'bot');
+  let contentHtml = '<div class="who">' + (who === 'user' ? '我' : '助手建议') + '</div>';
+  contentHtml += who === 'user' ? escapeHtml(text) : md2html(text);
+  if (toolLog && toolLog.length > 0) contentHtml += renderToolLog(toolLog);
+  if (who === 'bot') {
+    let html = '<div class="content">' + contentHtml + '</div>';
+    if (sources && sources.length > 0) html += renderSources(sources);
+    div.innerHTML = html;
+  } else {
+    div.innerHTML = contentHtml;
+  }
+  chatEl.appendChild(div);
+  if (who === 'bot') {
+    if (chatEl.scrollHeight > chatEl.clientHeight) {
+      chatEl.scrollTop = chatEl.scrollHeight - div.offsetHeight;
+    } else {
+      div.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  } else {
+    chatEl.scrollTop = chatEl.scrollHeight;
+  }
+}
+
+function renderSources(sources) {
+  const cited = sources.filter(s => s.role === 'cite');
+  const related = sources.filter(s => s.role === 'related');
+  let html = '<div class="sources-wrap"><div class="src-toggle" onclick="this.parentElement.classList.toggle(\'expanded\')">📎 来源资料（点击展开/收起）</div><div class="src-cards">';
+  if (cited.length > 0) {
+    html += '<div class="src-title">引用来源</div>';
+    for (const s of cited) html += renderSourceCard(s);
+  }
+  if (related.length > 0) {
+    html += '<div class="related-title">延伸阅读</div>';
+    for (const s of related) html += renderSourceCard(s);
+  }
+  html += '</div></div>';
+  return html;
+}
+
+function renderSourceCard(s) {
+  const num = s.id || '';
+  const name = s.name_cn || '';
+  const org = s.source_org || '来源待核实';
+  const title = s.source_title || '';
+  const url = s.source_url || '';
+  const date = s.source_date || '';
+  const excerpt = s.excerpt || '';
+  const isUnverified = org === '来源待核实' || !url;
+  let html = '<div class="src-card' + (s.role === 'related' ? ' related' : '') + '" data-num="' + num + '">';
+  html += '<div><span class="src-num">' + num + '</span><span class="src-name">' + escapeHtml(name) + '</span></div>';
+  html += '<div class="src-org">' + escapeHtml(org);
+  if (title) html += '｜' + escapeHtml(title);
+  if (date) html += '｜' + escapeHtml(date);
+  html += '</div>';
+  if (excerpt) html += '<div class="src-excerpt">' + escapeHtml(excerpt) + '</div>';
+  if (url) {
+    html += '<a class="src-link" href="' + escapeHtml(url) + '" target="_blank" rel="noopener">查看原文 →</a>';
+  } else if (isUnverified) {
+    html += '<span class="src-unverified">来源待核实，暂无原文链接</span>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function scrollToSource(num) {
+  const card = document.querySelector('.src-card[data-num="' + num + '"]');
+  if (card) {
+    const wrap = card.closest('.sources-wrap');
+    if (wrap && !wrap.classList.contains('expanded')) wrap.classList.add('expanded');
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    card.style.outline = '2px solid #1565c0';
+    card.style.outlineOffset = '2px';
+    setTimeout(() => { card.style.outline = ''; card.style.outlineOffset = ''; }, 2000);
+  }
+}
+
+function renderToolLog(log) {
+  let html = '<div class="tool-log"><div class="title">工具调用记录</div>';
+  for (const t of log) {
+    const icon = t.ok ? '✓' : '✗';
+    const cls = t.ok ? 'ok' : 'fail';
+    html += `<div class="tool-item"><span class="icon ${cls}">${icon}</span><span class="label">${t.label}</span><span class="detail">${escapeHtml(t.detail || '')}</span><span class="dur">${t.duration_ms}ms</span></div>`;
+  }
+  html += '</div>';
+  return html;
+}
+
+function escapeHtml(s) { return (s||'').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+function md2html(s) {
+  s = s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const lines = s.split('\n');
+  const out = [];
+  let i = 0;
+  while (i < lines.length) {
+    const t = lines[i].trim();
+    if (t.startsWith('|') && t.endsWith('|') && i + 1 < lines.length && /^\|[-:\s|]+\|$/.test(lines[i + 1].trim())) {
+      const header = t.slice(1, -1).split('|').map(c => c.trim());
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|') && lines[i].trim().endsWith('|')) {
+        rows.push(lines[i].trim().slice(1, -1).split('|').map(c => c.trim()));
+        i++;
+      }
+      let tbl = '<table><thead><tr>' + header.map(c => '<th>' + c + '</th>').join('') + '</tr></thead><tbody>';
+      for (const r of rows) tbl += '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>';
+      out.push(tbl + '</tbody></table>');
+      continue;
+    }
+    out.push(lines[i]);
+    i++;
+  }
+  let html = out.join('\n');
+  html = html.replace(/^### (.*)$/gm, '<h4>$1</h4>').replace(/^## (.*)$/gm, '<h3>$1</h3>').replace(/^# (.*)$/gm, '<h2>$1</h2>');
+  html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  html = html.replace(/^[-*] (.*)$/gm, '<li>$1</li>');
+  html = html.replace(/(<li>.*<\/li>\n?)+/g, m => '<ul>' + m.replace(/\n/g, '') + '</ul>');
+  html = html.replace(/\[(\d+)\]/g, '<sup class="cite-ref" onclick="scrollToSource($1)">[$1]</sup>');
+  html = html.replace(/\n/g, '<br>');
+  return html;
+}
+
+function pct(p) { return (p * 100).toFixed(2) + '%'; }
+
+function renderClassify(d) {
+  currentPredict = d;
+  document.getElementById('top1').innerHTML =
+    `<span class="cn">${d.label_cn}</span> <span class="muted">(${d.label})</span><span class="pct">模型预测概率 ${pct(d.confidence)}</span>`;
+  const hint = document.getElementById('hint');
+  if (d.label.startsWith('Fresh')) hint.textContent = '模型判为健康类。本结果为初筛参考，若图片存在可疑病斑请人工复核。';
+  else if (d.confidence < 0.5) hint.textContent = '置信度偏低，结果仅供参考，建议由农技人员人工复核确认。';
+  else hint.textContent = '本结果为图片初筛参考，不作为最终诊断结论。';
+  document.getElementById('topk').innerHTML = '<div style="font-size:13px;color:#666;margin:0 0 6px">候选类别</div>' + d.topk.map((t, i) =>
+    `<div class="topk-item"><div class="name">${i+1}. ${t.label_cn} <span class="muted">(${t.label})</span> ${pct(t.probability)}</div>` +
+    `<div class="bar"><i style="width:${Math.min(100,t.probability*100).toFixed(2)}%"></i></div></div>`
+  ).join('');
+  resultCard.style.display = 'block';
+  flagBox.style.display = 'none';
+}
+
+init();
+</script>
+</body>
+</html>

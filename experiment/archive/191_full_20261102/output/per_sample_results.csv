@@ -1,0 +1,192 @@
+﻿anonymous_id,true_label,a_pred,a_conf,a_preprocess_ms,a_inference_ms,a_total_ms,b_pred,b_conf,b_status,b_tokens,b_ms,c_pred,c_conf,c_status,c_tokens,c_ms
+S001,Anthracnose,Downy Mildew,0.8963513374328613,47.97,59.42,107.39,Anthracnose,0.9,success,2451,5380.45,Downy Mildew,0.9,success,2065,2723.94
+S002,Anthracnose,Anthracnose,0.7266917824745178,45.04,42.23,87.26,Anthracnose,0.75,success,3091,9234.19,Anthracnose,0.72,success,2128,2483.75
+S003,Anthracnose,Anthracnose,0.5310633182525635,44.26,49.37,93.63,Downy Mildew,0.78,success,1981,3110.31,Anthracnose,0.55,success,2687,6500.27
+S004,Anthracnose,Anthracnose,0.9997877478599548,51.26,36.61,87.87,Downy Mildew,0.65,success,1941,2588.72,Anthracnose,0.9,success,2146,2586.24
+S005,Anthracnose,Anthracnose,0.6989651918411255,48.43,45.12,93.56,Anthracnose,0.85,success,3369,10690.96,Anthracnose,0.72,success,2428,4789.81
+S006,Anthracnose,Anthracnose,0.9959930181503296,54.85,39.52,94.37,Downy Mildew,0.72,success,2067,3467.68,Anthracnose,0.92,success,2402,4089.32
+S007,Anthracnose,Anthracnose,0.9987834095954895,53.44,35.46,88.89,Anthracnose,0.85,success,3078,9597.81,Anthracnose,0.97,success,2116,2713.83
+S008,Anthracnose,Anthracnose,0.9970546960830688,59.0,49.5,108.5,Downy Mildew,0.85,success,1963,2674.6,Anthracnose,0.85,success,2186,3274.86
+S009,Anthracnose,Bacterial Wilt,0.9982796907424927,52.52,35.07,87.59,Downy Mildew,0.72,success,2046,3873.53,Bacterial Wilt,0.9,success,2377,4321.99
+S010,Anthracnose,Gummy Stem Blight,0.6612434387207031,43.86,35.84,79.69,Downy Mildew,0.72,success,1977,3726.41,Gummy Stem Blight,0.7,success,2358,3900.37
+S011,Anthracnose,Anthracnose,0.5535516738891602,50.97,64.29,115.26,Downy Mildew,0.8,success,2036,3255.36,Anthracnose,0.6,success,2863,7952.88
+S012,Anthracnose,Anthracnose,0.9999994039535522,57.18,41.65,98.83,Downy Mildew,0.72,success,1953,2588.11,Downy Mildew,0.65,success,2943,8110.66
+S013,Anthracnose,Gummy Stem Blight,0.844030499458313,53.72,38.52,92.24,Downy Mildew,0.6,success,2067,3416.05,Gummy Stem Blight,0.8,success,2761,6422.88
+S014,Anthracnose,Anthracnose,0.9999157190322876,47.31,39.39,86.7,Downy Mildew,0.62,success,2153,4090.72,Anthracnose,0.85,success,2324,3443.85
+S015,Anthracnose,Anthracnose,0.9999716281890869,40.99,36.26,77.25,Downy Mildew,0.72,success,2071,3711.9,Anthracnose,0.95,success,2466,5039.56
+S016,Anthracnose,Anthracnose,0.9978188276290894,46.97,37.94,84.91,Anthracnose,0.62,success,1994,2949.92,Anthracnose,0.88,success,2229,3334.19
+S017,Anthracnose,Anthracnose,0.9910539984703064,52.21,43.84,96.05,Downy Mildew,0.72,success,1910,2195.01,Anthracnose,0.85,success,2039,1998.83
+S018,Anthracnose,Anthracnose,0.9880220890045166,65.77,50.85,116.62,Downy Mildew,0.75,success,3353,11597.9,Anthracnose,0.92,success,2239,3692.02
+S019,Anthracnose,Anthracnose,0.5199580192565918,48.34,38.82,87.16,Fresh Leaf,0.85,success,3428,11610.29,Anthracnose,0.6,success,2173,3195.66
+S020,Anthracnose,Anthracnose,0.9845059514045715,44.52,50.78,95.31,Fresh Leaf,0.45,success,3066,10266.94,Anthracnose,0.72,success,2431,4827.2
+S021,Anthracnose,Anthracnose,0.9910256266593933,42.64,54.54,97.18,Downy Mildew,0.6,success,3053,9072.19,Anthracnose,0.88,success,2205,3111.26
+S022,Anthracnose,Anthracnose,0.7152884006500244,54.3,53.7,108.0,Fresh Leaf,0.85,success,2929,9083.71,Anthracnose,0.75,success,2250,3898.35
+S023,Anthracnose,Anthracnose,0.9986979961395264,55.09,56.77,111.86,Downy Mildew,0.72,success,1847,1724.03,Anthracnose,0.9,success,2412,4246.87
+S024,Bacterial Wilt,Bacterial Wilt,0.9996065497398376,52.57,54.07,106.64,Downy Mildew,0.65,success,2227,4630.98,Bacterial Wilt,0.95,success,2488,5277.5
+S025,Bacterial Wilt,Gummy Stem Blight,0.7945579886436462,46.36,52.63,98.99,Downy Mildew,0.85,success,1881,2374.34,Gummy Stem Blight,0.7,success,2703,6678.9
+S026,Bacterial Wilt,Anthracnose,0.6075690388679504,51.27,54.84,106.1,Downy Mildew,0.75,success,2031,3267.95,Anthracnose,0.55,success,2383,4613.12
+S027,Bacterial Wilt,Bacterial Wilt,0.9995728135108948,47.27,56.84,104.11,Downy Mildew,0.85,success,3118,9920.73,Bacterial Wilt,0.85,success,2128,3493.48
+S028,Bacterial Wilt,Bacterial Wilt,0.999994158744812,57.92,51.44,109.37,Bacterial Wilt,0.6,success,2535,6892.85,Bacterial Wilt,0.78,success,2108,2948.33
+S029,Bacterial Wilt,Bacterial Wilt,0.9007616639137268,49.34,67.18,116.51,,,parse_error,3753,15610.07,Bacterial Wilt,0.85,success,2079,2286.02
+S030,Bacterial Wilt,Bacterial Wilt,0.9740623235702515,60.92,62.39,123.31,Bacterial Wilt,0.72,success,2182,5082.54,Bacterial Wilt,0.95,success,2014,2031.01
+S031,Bacterial Wilt,Bacterial Wilt,0.9997215867042542,56.09,61.44,117.53,Bacterial Wilt,0.72,success,2036,3405.08,Bacterial Wilt,0.95,success,2074,2169.01
+S032,Bacterial Wilt,Bacterial Wilt,0.9997820258140564,56.21,53.13,109.34,Bacterial Wilt,0.7,success,2481,6317.45,Bacterial Wilt,0.95,success,2103,2504.73
+S033,Bacterial Wilt,Bacterial Wilt,0.9965566396713257,50.0,63.46,113.45,Bacterial Wilt,0.85,success,2341,4835.84,Bacterial Wilt,0.95,success,2045,2169.66
+S034,Bacterial Wilt,Bacterial Wilt,0.9966748952865601,54.85,60.77,115.62,Downy Mildew,0.85,success,2328,4925.29,Bacterial Wilt,0.95,success,2195,3413.31
+S035,Bacterial Wilt,Bacterial Wilt,0.9996569156646729,52.61,49.92,102.53,,,parse_error,3753,15462.26,Bacterial Wilt,0.97,success,2169,2998.21
+S036,Bacterial Wilt,Bacterial Wilt,0.9914616346359253,44.41,62.24,106.65,Gummy Stem Blight,0.88,success,2364,4547.51,Gummy Stem Blight,0.8,success,2655,5917.54
+S037,Bacterial Wilt,Bacterial Wilt,0.8247148990631104,52.32,45.83,98.15,Bacterial Wilt,0.62,success,2040,3251.28,Bacterial Wilt,0.78,success,2219,3049.29
+S038,Bacterial Wilt,Bacterial Wilt,0.8882179856300354,45.32,54.28,99.6,Downy Mildew,0.62,success,1998,2871.6,Bacterial Wilt,0.78,success,2317,3809.99
+S039,Bacterial Wilt,Bacterial Wilt,0.9878559708595276,56.81,51.73,108.54,Bacterial Wilt,0.85,success,2509,6724.2,Bacterial Wilt,0.9,success,2092,2345.3
+S040,Bacterial Wilt,Bacterial Wilt,0.9998736381530762,49.3,48.95,98.25,Bacterial Wilt,0.6,success,2175,4139.58,Bacterial Wilt,0.95,success,2067,2829.25
+S041,Bacterial Wilt,Bacterial Wilt,0.9991956353187561,48.05,40.63,88.68,Bacterial Wilt,0.6,success,2004,4125.17,Bacterial Wilt,0.9,success,2088,2492.64
+S042,Bacterial Wilt,Bacterial Wilt,0.9999998807907104,52.79,52.09,104.88,Bacterial Wilt,0.72,success,1949,2545.32,Bacterial Wilt,0.85,success,2083,2316.52
+S043,Bacterial Wilt,Bacterial Wilt,1.0,41.1,65.99,107.09,,,parse_error,3753,15421.92,Bacterial Wilt,0.9,success,2102,2628.86
+S044,Bacterial Wilt,Bacterial Wilt,0.9947252869606018,52.4,51.93,104.33,Downy Mildew,0.62,success,1974,2996.55,Bacterial Wilt,0.88,success,2171,2772.84
+S045,Bacterial Wilt,Bacterial Wilt,0.9999842643737793,51.12,50.94,102.06,Downy Mildew,0.72,success,2087,3131.81,Bacterial Wilt,0.95,success,2214,3393.77
+S046,Bacterial Wilt,Bacterial Wilt,0.9999990463256836,47.64,45.09,92.73,Bacterial Wilt,0.6,success,2099,4142.56,Bacterial Wilt,0.85,success,2227,3583.26
+S047,Bacterial Wilt,Bacterial Wilt,0.9710846543312073,46.59,64.55,111.14,Downy Mildew,0.72,success,2023,2951.96,Bacterial Wilt,0.85,success,2157,2630.13
+S048,Belly Rot,Belly Rot,0.9990409016609192,72.29,59.43,131.72,Belly Rot,0.62,success,2133,3833.08,Belly Rot,0.95,success,2084,2504.87
+S049,Belly Rot,Belly Rot,0.9999920129776001,63.53,41.94,105.47,Belly Rot,0.55,success,2183,4738.61,Belly Rot,0.92,success,2169,2822.12
+S050,Belly Rot,Belly Rot,0.9999985694885254,83.95,59.33,143.28,Belly Rot,0.85,success,3277,10523.79,Belly Rot,0.75,success,2667,5912.06
+S051,Belly Rot,Belly Rot,0.9999947547912598,49.66,46.28,95.94,,,parse_error,3753,14421.17,Belly Rot,0.75,success,2784,6810.06
+S052,Belly Rot,Belly Rot,0.9999978542327881,45.79,57.17,102.96,Fresh Cucumber,0.72,success,2241,4387.34,Belly Rot,0.95,success,2287,3518.26
+S053,Belly Rot,Belly Rot,0.9999914169311523,52.81,53.32,106.13,Anthracnose,0.85,success,2698,6790.99,Belly Rot,0.75,success,3486,11958.53
+S054,Belly Rot,Belly Rot,0.9999995231628418,49.5,52.85,102.34,Belly Rot,0.85,success,2578,6526.81,Belly Rot,0.85,success,2228,3371.03
+S055,Belly Rot,Belly Rot,0.9999722242355347,55.32,45.27,100.59,Fresh Cucumber,0.85,success,2005,2604.41,Belly Rot,0.85,success,2219,3184.93
+S056,Belly Rot,Belly Rot,1.0,51.2,42.16,93.36,Belly Rot,0.85,success,3113,9779.57,Belly Rot,0.9,success,2397,4478.34
+S057,Belly Rot,Belly Rot,1.0,38.81,37.85,76.66,Anthracnose,0.6,success,2447,5869.02,Belly Rot,0.78,success,2495,5091.35
+S058,Belly Rot,Belly Rot,1.0,41.58,36.12,77.69,Belly Rot,0.85,success,2928,8535.77,Belly Rot,0.85,success,2359,3997.3
+S059,Belly Rot,Belly Rot,1.0,57.64,70.21,127.85,Anthracnose,0.9,success,2897,8203.55,Belly Rot,0.7,success,2465,4986.02
+S060,Belly Rot,Belly Rot,0.9999998807907104,64.15,65.77,129.92,Belly Rot,0.65,success,2150,3954.65,Belly Rot,0.9,success,2234,3383.24
+S061,Belly Rot,Belly Rot,0.9998656511306763,62.21,47.87,110.08,Belly Rot,0.6,success,2515,6638.02,Belly Rot,0.9,success,2200,3477.47
+S062,Belly Rot,Belly Rot,0.9999877214431763,47.24,60.22,107.46,,,parse_error,3753,14712.18,Belly Rot,0.9,success,2152,2546.49
+S063,Belly Rot,Belly Rot,0.9999918937683105,47.52,48.12,95.64,Belly Rot,0.68,success,1993,3223.93,Belly Rot,0.85,success,2240,3134.61
+S064,Belly Rot,Belly Rot,0.9996071457862854,51.01,49.18,100.19,Anthracnose,0.6,success,2000,2688.49,Belly Rot,0.95,success,2187,2989.69
+S065,Belly Rot,Belly Rot,0.9970324039459229,45.59,47.25,92.84,Belly Rot,0.78,success,2063,3462.23,Belly Rot,0.97,success,2132,2971.55
+S066,Belly Rot,Belly Rot,0.9946867227554321,42.69,48.86,91.55,Belly Rot,0.85,success,2666,7330.62,Belly Rot,0.95,success,2179,2894.68
+S067,Belly Rot,Belly Rot,0.9962980151176453,44.76,48.91,93.68,Belly Rot,0.62,success,2497,6559.08,Belly Rot,0.9,success,2113,2410.79
+S068,Belly Rot,Belly Rot,0.9999948740005493,44.22,46.14,90.36,Belly Rot,0.78,success,1953,3283.18,Belly Rot,0.9,success,2167,2901.29
+S069,Belly Rot,Belly Rot,0.9845073223114014,43.28,40.06,83.34,Belly Rot,0.7,success,2304,4896.15,Belly Rot,0.92,success,1980,1550.82
+S070,Belly Rot,Belly Rot,0.9999916553497314,46.63,38.98,85.61,Belly Rot,0.62,success,3183,11240.12,Belly Rot,0.7,success,2359,4114.68
+S071,Belly Rot,Belly Rot,0.9999591112136841,47.72,50.24,97.95,Belly Rot,0.65,success,2150,4056.26,Belly Rot,0.75,success,2315,3592.85
+S072,Downy Mildew,Fresh Leaf,0.8610193133354187,41.96,74.59,116.56,Downy Mildew,0.95,success,2321,4514.19,Downy Mildew,0.72,success,2166,2640.13
+S073,Downy Mildew,Fresh Leaf,0.997515082359314,69.56,51.32,120.88,Downy Mildew,0.95,success,2230,3876.27,Fresh Leaf,0.65,success,2621,6023.83
+S074,Downy Mildew,Fresh Leaf,0.9777151346206665,47.87,46.32,94.19,Downy Mildew,0.85,success,2560,6067.79,Fresh Leaf,0.95,success,2230,3619.72
+S075,Downy Mildew,Downy Mildew,0.9930332899093628,43.74,39.05,82.78,Downy Mildew,0.75,success,2952,8954.48,Downy Mildew,0.88,success,2085,2398.38
+S076,Downy Mildew,Downy Mildew,0.9968026876449585,60.7,65.04,125.74,Downy Mildew,0.72,success,2140,4343.55,Downy Mildew,0.88,success,2122,2835.52
+S077,Downy Mildew,Downy Mildew,0.9853635430335999,61.72,64.22,125.94,Downy Mildew,0.65,success,2056,3267.47,Downy Mildew,0.97,success,1986,1836.5
+S078,Downy Mildew,Downy Mildew,0.9991834759712219,49.1,34.94,84.05,Downy Mildew,0.85,success,2713,7497.87,Downy Mildew,0.92,success,2111,2515.25
+S079,Downy Mildew,Downy Mildew,0.9971147775650024,59.61,72.28,131.89,Downy Mildew,0.9,success,2709,7096.28,Downy Mildew,0.92,success,2126,2731.68
+S080,Downy Mildew,Downy Mildew,0.9997232556343079,61.73,61.26,122.99,Downy Mildew,0.78,success,1991,3689.85,Downy Mildew,0.95,success,2038,2023.22
+S081,Downy Mildew,Downy Mildew,0.9898080229759216,65.34,58.55,123.89,Downy Mildew,0.85,success,2566,6808.45,Downy Mildew,0.95,success,1958,1495.48
+S082,Downy Mildew,Downy Mildew,0.988653838634491,70.35,59.35,129.71,Downy Mildew,0.72,success,1868,2141.92,Downy Mildew,0.96,success,2053,2468.18
+S083,Downy Mildew,Downy Mildew,0.9995942711830139,58.82,51.85,110.67,Downy Mildew,0.85,success,2551,5620.07,Downy Mildew,0.95,success,2034,1957.94
+S084,Downy Mildew,Downy Mildew,0.9999889135360718,52.71,47.33,100.03,Downy Mildew,0.85,success,2434,5397.91,Downy Mildew,0.87,success,1991,2265.7
+S085,Downy Mildew,Downy Mildew,0.9999761581420898,44.05,36.97,81.03,Downy Mildew,0.8,success,1949,2756.38,Downy Mildew,0.95,success,1953,1333.33
+S086,Downy Mildew,Downy Mildew,0.9795389771461487,58.6,57.11,115.71,Downy Mildew,0.85,success,2483,5997.31,Downy Mildew,0.9,success,2087,2432.7
+S087,Downy Mildew,Downy Mildew,0.9924752116203308,44.92,59.1,104.02,Downy Mildew,0.95,success,2471,6190.06,Downy Mildew,0.95,success,1996,1423.97
+S088,Downy Mildew,Downy Mildew,0.959210991859436,52.0,55.2,107.2,Downy Mildew,0.85,success,1910,3363.22,Downy Mildew,0.92,success,1968,1441.76
+S089,Downy Mildew,Downy Mildew,0.5176230072975159,52.51,47.78,100.3,Downy Mildew,0.78,success,1978,2761.63,Downy Mildew,0.85,success,2063,2255.45
+S090,Downy Mildew,Anthracnose,0.9649770259857178,48.66,41.83,90.49,Anthracnose,0.65,success,2476,6513.31,Anthracnose,0.92,success,2065,1951.51
+S091,Downy Mildew,Downy Mildew,0.9999990463256836,46.18,33.66,79.84,Downy Mildew,0.95,success,2183,4197.38,Downy Mildew,0.95,success,2005,1626.22
+S092,Downy Mildew,Downy Mildew,0.9999682903289795,50.69,42.08,92.77,Downy Mildew,0.9,success,2359,4845.32,Downy Mildew,0.95,success,1986,1485.72
+S093,Downy Mildew,Downy Mildew,0.9999916553497314,43.86,40.74,84.6,Downy Mildew,0.85,success,1924,2721.79,Downy Mildew,0.85,success,2044,1955.27
+S094,Downy Mildew,Downy Mildew,0.997638463973999,40.79,37.22,78.01,Downy Mildew,0.75,success,2092,3867.57,Downy Mildew,0.98,success,1993,1577.32
+S095,Downy Mildew,Downy Mildew,0.9992735981941223,41.99,35.56,77.55,Downy Mildew,0.95,success,2377,4760.43,Downy Mildew,0.95,success,2005,1777.88
+S096,Fresh Cucumber,Fresh Cucumber,0.9999995231628418,43.5,38.9,82.4,Fresh Cucumber,0.95,success,2631,6517.51,Fresh Cucumber,0.98,success,2100,2303.84
+S097,Fresh Cucumber,Fresh Cucumber,0.5446872115135193,42.46,50.62,93.08,Fresh Cucumber,0.92,success,1938,2916.25,Fresh Cucumber,0.68,success,2183,3002.25
+S098,Fresh Cucumber,Fresh Cucumber,0.99994957447052,67.44,66.57,134.01,Fresh Cucumber,0.85,success,2001,2977.11,Fresh Cucumber,0.98,success,2061,2137.42
+S099,Fresh Cucumber,Fresh Cucumber,0.937524676322937,58.77,60.92,119.69,Fresh Cucumber,0.95,success,2292,4293.43,Fresh Cucumber,0.95,success,1992,2056.94
+S100,Fresh Cucumber,Fresh Cucumber,0.994026780128479,67.39,79.68,147.08,Fresh Cucumber,0.72,success,2328,4934.37,Fresh Cucumber,0.9,success,2014,1914.66
+S101,Fresh Cucumber,Fresh Cucumber,0.9997480511665344,60.55,55.36,115.91,Fresh Cucumber,0.95,success,2371,4425.75,Fresh Cucumber,0.98,success,2050,1803.93
+S102,Fresh Cucumber,Belly Rot,0.8395525813102722,58.23,62.97,121.2,Fresh Cucumber,0.9,success,1940,2818.84,Fresh Cucumber,0.75,success,2183,2794.6
+S103,Fresh Cucumber,Fresh Cucumber,0.999982476234436,60.0,57.41,117.41,Fresh Cucumber,0.8,success,2124,3670.94,Fresh Cucumber,0.85,success,2194,3286.23
+S104,Fresh Cucumber,Fresh Cucumber,0.9996294975280762,54.43,72.38,126.8,Fresh Cucumber,0.95,success,2898,8154.26,Fresh Cucumber,0.97,success,2029,1780.34
+S105,Fresh Cucumber,Fresh Cucumber,0.9999977350234985,60.38,64.96,125.33,Fresh Cucumber,0.85,success,1981,2913.16,Fresh Cucumber,0.8,success,2049,2425.78
+S106,Fresh Cucumber,Fresh Cucumber,0.9999653100967407,49.12,43.45,92.56,Fresh Cucumber,0.95,success,2523,6506.31,Fresh Cucumber,0.8,success,2365,4703.75
+S107,Fresh Cucumber,Fresh Cucumber,0.9999299049377441,57.33,53.78,111.11,Fresh Cucumber,0.92,success,2047,3556.85,Fresh Cucumber,0.95,success,2033,1883.41
+S108,Fresh Cucumber,Fresh Cucumber,0.9999986886978149,58.03,68.34,126.36,Fresh Cucumber,0.95,success,2615,6754.94,Fresh Cucumber,0.75,success,2332,4187.47
+S109,Fresh Cucumber,Fresh Cucumber,0.9999998807907104,75.33,64.55,139.88,Fresh Cucumber,0.95,success,1975,2796.75,Fresh Cucumber,0.95,success,1993,1763.9
+S110,Fresh Cucumber,Fresh Cucumber,0.9999994039535522,68.39,61.08,129.47,Fresh Cucumber,0.78,success,2135,4704.08,Fresh Cucumber,0.92,success,2019,2016.05
+S111,Fresh Cucumber,Fresh Cucumber,1.0,48.0,39.25,87.25,Fresh Cucumber,0.9,success,2621,7354.32,Fresh Cucumber,0.85,success,2095,2165.42
+S112,Fresh Cucumber,Fresh Cucumber,0.9999610185623169,60.53,51.98,112.52,Fresh Cucumber,0.7,success,2021,3746.3,Fresh Cucumber,0.95,success,2314,3497.69
+S113,Fresh Cucumber,Fresh Cucumber,1.0,43.14,56.26,99.4,Fresh Cucumber,0.95,success,2533,6261.6,Fresh Cucumber,0.95,success,2127,2152.42
+S114,Fresh Cucumber,Fresh Cucumber,1.0,50.45,86.14,136.59,Fresh Cucumber,0.72,success,1899,2435.47,Fresh Cucumber,0.95,success,2201,3650.35
+S115,Fresh Cucumber,Fresh Cucumber,1.0,48.42,57.12,105.54,Fresh Cucumber,0.85,success,1986,3624.44,Fresh Cucumber,0.88,success,2148,2874.96
+S116,Fresh Cucumber,Fresh Cucumber,0.9992413520812988,91.12,80.99,172.11,Fresh Cucumber,0.7,success,1929,2446.27,Fresh Cucumber,0.98,success,2216,3129.94
+S117,Fresh Cucumber,Fresh Cucumber,0.9999513626098633,55.14,64.56,119.7,Fresh Cucumber,0.9,success,1977,2636.28,Fresh Cucumber,0.9,success,2010,1901.0
+S118,Fresh Cucumber,Fresh Cucumber,1.0,53.93,60.36,114.29,Fresh Cucumber,0.78,success,1994,2768.91,Fresh Cucumber,0.95,success,1994,2246.78
+S119,Fresh Cucumber,Fresh Cucumber,0.9999901056289673,48.7,61.41,110.11,Fresh Cucumber,0.95,success,2427,5762.37,Fresh Cucumber,0.96,success,2086,2373.08
+S120,Fresh Leaf,Fresh Leaf,0.9999934434890747,59.14,53.63,112.77,Fresh Leaf,0.95,success,2256,4652.21,Fresh Leaf,0.95,success,2020,2056.22
+S121,Fresh Leaf,Fresh Leaf,0.9560514688491821,52.22,55.89,108.11,Fresh Leaf,0.98,success,2208,4349.28,Fresh Leaf,0.95,success,1932,1260.13
+S122,Fresh Leaf,Fresh Leaf,0.9919213056564331,47.42,55.29,102.71,Fresh Leaf,0.92,success,1836,2505.05,Fresh Leaf,0.98,success,1950,1803.18
+S123,Fresh Leaf,Fresh Leaf,0.5974363684654236,57.35,64.99,122.34,Fresh Leaf,0.9,success,2323,5106.25,Fresh Leaf,0.85,success,2141,2459.91
+S124,Fresh Leaf,Fresh Leaf,0.9940748810768127,63.1,61.48,124.58,Fresh Leaf,0.95,success,2126,3766.22,Fresh Leaf,0.95,success,1993,2095.66
+S125,Fresh Leaf,Fresh Leaf,0.9999979734420776,54.55,62.2,116.75,Fresh Leaf,0.97,success,1794,2462.93,Fresh Leaf,0.99,success,1931,1315.26
+S126,Fresh Leaf,Fresh Leaf,0.9996302127838135,44.58,62.63,107.21,Fresh Leaf,0.95,success,1830,1698.45,Fresh Leaf,0.98,success,2015,1796.86
+S127,Fresh Leaf,Fresh Leaf,0.9999985694885254,59.89,59.47,119.36,Fresh Leaf,0.78,success,2005,3554.1,Fresh Leaf,0.9,success,2019,1904.09
+S128,Fresh Leaf,Fresh Leaf,0.9999152421951294,59.78,66.41,126.2,Fresh Leaf,0.95,success,1843,2492.01,Fresh Leaf,0.99,success,1919,1227.98
+S129,Fresh Leaf,Fresh Leaf,0.9999769926071167,58.06,59.65,117.71,Fresh Leaf,0.95,success,2005,2993.56,Fresh Leaf,0.99,success,1940,1106.76
+S130,Fresh Leaf,Fresh Leaf,0.9999598264694214,56.42,49.64,106.07,Fresh Leaf,0.92,success,1860,1874.35,Fresh Leaf,0.98,success,1929,1548.61
+S131,Fresh Leaf,Bacterial Wilt,0.538716733455658,51.23,45.3,96.53,Fresh Leaf,0.85,success,2529,6150.96,Fresh Leaf,0.75,success,2145,3124.3
+S132,Fresh Leaf,Fresh Leaf,0.999824583530426,51.26,60.59,111.86,Fresh Leaf,0.95,success,2494,5420.68,Fresh Leaf,0.99,success,1955,1517.8
+S133,Fresh Leaf,Fresh Leaf,0.999994158744812,61.4,59.97,121.38,Fresh Leaf,0.9,success,2317,4178.22,Fresh Leaf,0.95,success,2004,2256.08
+S134,Fresh Leaf,Fresh Leaf,0.9964906573295593,48.03,61.57,109.61,Fresh Leaf,0.82,success,2027,4178.52,Fresh Leaf,0.95,success,2179,3335.64
+S135,Fresh Leaf,Fresh Leaf,0.9997630715370178,57.66,58.65,116.31,Fresh Leaf,0.9,success,1923,2449.8,Fresh Leaf,0.95,success,1999,1476.12
+S136,Fresh Leaf,Fresh Leaf,0.9998576641082764,56.8,55.63,112.43,Fresh Leaf,0.95,success,2257,4094.03,Fresh Leaf,0.97,success,1960,1511.52
+S137,Fresh Leaf,Fresh Leaf,0.9984533786773682,52.78,50.6,103.37,Fresh Leaf,0.85,success,2068,3277.04,Fresh Leaf,0.92,success,2116,2735.64
+S138,Fresh Leaf,Fresh Leaf,0.9998986721038818,54.91,56.17,111.08,Fresh Leaf,0.85,success,1954,3369.09,Fresh Leaf,0.95,success,2039,2046.92
+S139,Fresh Leaf,Fresh Leaf,0.9997525811195374,58.02,49.24,107.27,Fresh Leaf,0.88,success,2005,2921.09,Fresh Leaf,0.95,success,1942,1387.95
+S140,Fresh Leaf,Fresh Leaf,0.5767287611961365,46.48,46.82,93.3,Fresh Leaf,0.9,success,1974,2372.07,Fresh Leaf,0.9,success,1990,1395.34
+S141,Fresh Leaf,Fresh Leaf,0.9994279742240906,45.63,44.34,89.97,Fresh Leaf,0.98,success,2094,3639.63,Fresh Leaf,0.99,success,1944,1337.48
+S142,Fresh Leaf,Fresh Leaf,0.9999901056289673,44.22,46.06,90.28,Downy Mildew,0.55,success,2996,9991.78,Fresh Leaf,0.85,success,2308,4135.18
+S143,Fresh Leaf,Fresh Leaf,0.9999723434448242,47.75,54.01,101.77,Downy Mildew,0.65,success,2335,5259.16,Fresh Leaf,0.75,success,2397,4146.43
+S144,Gummy Stem Blight,Gummy Stem Blight,0.9992399215698242,47.74,55.32,103.06,Downy Mildew,0.75,success,2012,3364.38,,,parse_error,3894,15255.69
+S145,Gummy Stem Blight,Gummy Stem Blight,0.9995226860046387,55.19,58.33,113.52,Downy Mildew,0.72,success,1986,2774.04,Downy Mildew,0.65,success,2360,4433.73
+S146,Gummy Stem Blight,Gummy Stem Blight,0.9362703561782837,57.53,60.81,118.34,Downy Mildew,0.75,success,2024,3281.62,Gummy Stem Blight,0.72,success,2441,4969.09
+S147,Gummy Stem Blight,Gummy Stem Blight,0.43297672271728516,53.76,54.44,108.21,Downy Mildew,0.85,success,2994,9640.17,Gummy Stem Blight,0.6,success,2819,6427.87
+S148,Gummy Stem Blight,Gummy Stem Blight,0.998263418674469,55.28,61.75,117.02,Downy Mildew,0.55,success,2442,6088.78,Gummy Stem Blight,0.85,success,2232,3019.09
+S149,Gummy Stem Blight,Gummy Stem Blight,0.7046899795532227,59.77,61.96,121.73,Downy Mildew,0.6,success,2595,7250.17,Gummy Stem Blight,0.72,success,2107,2338.37
+S150,Gummy Stem Blight,Gummy Stem Blight,0.9559343457221985,48.09,65.39,113.49,Downy Mildew,0.85,success,2918,8446.85,Gummy Stem Blight,0.88,success,2199,2945.37
+S151,Gummy Stem Blight,Gummy Stem Blight,0.9913355708122253,55.0,61.63,116.63,Downy Mildew,0.82,success,1942,2488.15,Gummy Stem Blight,0.95,success,2468,4637.44
+S152,Gummy Stem Blight,Fresh Leaf,0.7986607551574707,54.55,62.45,116.99,Downy Mildew,0.78,success,1925,2561.71,Downy Mildew,0.6,success,2638,6040.17
+S153,Gummy Stem Blight,Gummy Stem Blight,0.9998393058776855,54.03,65.91,119.94,Downy Mildew,0.78,success,1974,2823.22,Downy Mildew,0.62,success,2456,4380.97
+S154,Gummy Stem Blight,Gummy Stem Blight,0.9974472522735596,53.07,67.57,120.64,Downy Mildew,0.7,success,2079,4324.72,Gummy Stem Blight,0.85,success,2062,2465.45
+S155,Gummy Stem Blight,Gummy Stem Blight,0.9999995231628418,44.68,62.19,106.87,Gummy Stem Blight,0.85,success,2716,7247.99,Gummy Stem Blight,0.72,success,2169,3101.67
+S156,Gummy Stem Blight,Gummy Stem Blight,0.9998127818107605,57.13,62.17,119.3,Downy Mildew,0.85,success,2053,3515.17,Gummy Stem Blight,0.9,success,2250,3626.08
+S157,Gummy Stem Blight,Gummy Stem Blight,0.7374377250671387,54.38,45.41,99.79,Downy Mildew,0.88,success,2021,3029.03,Gummy Stem Blight,0.62,success,2634,5959.93
+S158,Gummy Stem Blight,Gummy Stem Blight,0.9992851614952087,41.51,42.5,84.01,Downy Mildew,0.9,success,2605,6878.97,Gummy Stem Blight,0.85,success,2382,4465.31
+S159,Gummy Stem Blight,Gummy Stem Blight,0.9999837875366211,45.73,51.54,97.28,Downy Mildew,0.95,success,2376,4867.82,,,parse_error,3894,10066.72
+S160,Gummy Stem Blight,Gummy Stem Blight,0.9999871253967285,60.5,48.29,108.79,Downy Mildew,0.82,success,1933,2509.85,Downy Mildew,0.78,success,2185,3101.89
+S161,Gummy Stem Blight,Gummy Stem Blight,0.9894217848777771,49.24,72.44,121.69,Downy Mildew,0.9,success,2830,7644.93,,,parse_error,3894,14427.8
+S162,Gummy Stem Blight,Gummy Stem Blight,0.999997615814209,57.25,58.09,115.34,Downy Mildew,0.65,success,2385,5651.89,Gummy Stem Blight,0.78,success,2192,2992.56
+S163,Gummy Stem Blight,Gummy Stem Blight,0.9997610449790955,53.03,63.31,116.34,Downy Mildew,0.85,success,3114,9377.94,Gummy Stem Blight,0.85,success,2963,7967.23
+S164,Gummy Stem Blight,Gummy Stem Blight,0.917464554309845,51.53,61.69,113.22,Downy Mildew,0.78,success,2057,3396.51,Gummy Stem Blight,0.72,success,2489,5175.79
+S165,Gummy Stem Blight,Gummy Stem Blight,0.9909045100212097,51.48,60.47,111.94,Downy Mildew,0.72,success,1929,2473.94,Gummy Stem Blight,0.75,success,2463,4797.26
+S166,Gummy Stem Blight,Gummy Stem Blight,0.9998419284820557,53.03,60.34,113.37,Downy Mildew,0.9,success,1954,2676.85,Gummy Stem Blight,0.95,success,2337,3910.14
+S167,Gummy Stem Blight,Gummy Stem Blight,0.9999662637710571,51.34,63.02,114.35,Downy Mildew,0.65,success,3302,11611.69,Gummy Stem Blight,0.75,success,2366,4654.01
+S168,Pythium Fruit Rot,Belly Rot,0.8112543225288391,52.73,59.29,112.02,Pythium Fruit Rot,0.72,success,2278,4787.79,Belly Rot,0.72,success,2251,3273.27
+S169,Pythium Fruit Rot,Pythium Fruit Rot,0.9973155856132507,50.41,54.95,105.37,Pythium Fruit Rot,0.72,success,2004,2975.99,Pythium Fruit Rot,0.95,success,2128,3247.76
+S170,Pythium Fruit Rot,Pythium Fruit Rot,0.8944206237792969,44.77,53.32,98.09,Belly Rot,0.65,success,2638,7452.99,Pythium Fruit Rot,0.85,success,2209,3372.32
+S171,Pythium Fruit Rot,Belly Rot,0.9912765026092529,51.38,58.78,110.16,Pythium Fruit Rot,0.75,success,2093,4013.92,Belly Rot,0.92,success,2467,4377.68
+S172,Pythium Fruit Rot,Pythium Fruit Rot,1.0,43.99,60.25,104.24,Pythium Fruit Rot,0.75,success,1994,2627.49,Pythium Fruit Rot,0.92,success,1977,1477.08
+S173,Pythium Fruit Rot,Pythium Fruit Rot,1.0,41.84,61.51,103.35,Pythium Fruit Rot,0.7,success,1985,2674.76,Pythium Fruit Rot,0.9,success,2070,1969.63
+S174,Pythium Fruit Rot,Pythium Fruit Rot,0.9999979734420776,51.18,72.58,123.77,Pythium Fruit Rot,0.75,success,1923,2627.85,Pythium Fruit Rot,0.95,success,2056,1926.63
+S175,Pythium Fruit Rot,Pythium Fruit Rot,1.0,56.21,74.43,130.64,Pythium Fruit Rot,0.85,success,1930,2829.21,Pythium Fruit Rot,0.92,success,2031,1718.61
+S176,Pythium Fruit Rot,Pythium Fruit Rot,1.0,48.97,61.15,110.11,Pythium Fruit Rot,0.7,success,2239,4421.22,Pythium Fruit Rot,0.92,success,2113,2365.39
+S177,Pythium Fruit Rot,Pythium Fruit Rot,0.9999998807907104,50.43,57.14,107.58,Pythium Fruit Rot,0.82,success,1950,2704.24,Pythium Fruit Rot,0.92,success,2152,2620.55
+S178,Pythium Fruit Rot,Pythium Fruit Rot,1.0,44.56,52.41,96.96,Pythium Fruit Rot,0.78,success,2176,4233.25,Pythium Fruit Rot,0.9,success,2033,1721.52
+S179,Pythium Fruit Rot,Pythium Fruit Rot,1.0,50.86,60.93,111.79,Pythium Fruit Rot,0.78,success,1935,2510.12,Pythium Fruit Rot,0.95,success,2153,2085.1
+S180,Pythium Fruit Rot,Pythium Fruit Rot,1.0,48.44,51.06,99.5,Pythium Fruit Rot,0.87,success,1918,2333.84,Pythium Fruit Rot,0.98,success,1984,1756.43
+S181,Pythium Fruit Rot,Pythium Fruit Rot,1.0,40.62,40.16,80.78,Pythium Fruit Rot,0.75,success,2003,3127.93,Pythium Fruit Rot,0.92,success,2120,2506.21
+S182,Pythium Fruit Rot,Pythium Fruit Rot,1.0,36.44,37.42,73.86,Pythium Fruit Rot,0.82,success,2053,3181.82,Pythium Fruit Rot,0.97,success,1968,1495.63
+S183,Pythium Fruit Rot,Pythium Fruit Rot,0.9999998807907104,38.56,44.55,83.11,Pythium Fruit Rot,0.85,success,1929,2491.96,Pythium Fruit Rot,0.95,success,2023,1844.49
+S184,Pythium Fruit Rot,Pythium Fruit Rot,1.0,54.02,40.85,94.87,Pythium Fruit Rot,0.85,success,1955,2629.22,Pythium Fruit Rot,0.92,success,2134,2641.94
+S185,Pythium Fruit Rot,Pythium Fruit Rot,0.9999998807907104,40.95,70.01,110.97,Pythium Fruit Rot,0.78,success,2358,5069.76,Pythium Fruit Rot,0.9,success,2235,2821.91
+S186,Pythium Fruit Rot,Pythium Fruit Rot,1.0,58.86,85.8,144.66,Pythium Fruit Rot,0.85,success,2030,3185.28,Pythium Fruit Rot,0.98,success,2029,2017.85
+S187,Pythium Fruit Rot,Pythium Fruit Rot,1.0,49.16,52.59,101.75,Pythium Fruit Rot,0.95,success,1893,2367.14,Pythium Fruit Rot,0.9,success,2004,1650.81
+S188,Pythium Fruit Rot,Pythium Fruit Rot,1.0,39.4,49.06,88.46,Pythium Fruit Rot,0.78,success,1981,2795.76,Pythium Fruit Rot,0.98,success,2041,1678.75
+S189,Pythium Fruit Rot,Pythium Fruit Rot,1.0,45.04,50.79,95.82,Pythium Fruit Rot,0.9,success,2006,2984.25,Pythium Fruit Rot,0.95,success,1948,1637.25
+S190,Pythium Fruit Rot,Pythium Fruit Rot,1.0,45.85,48.5,94.36,Pythium Fruit Rot,0.88,success,1878,1959.23,Pythium Fruit Rot,0.95,success,1947,1651.61
+S191,Pythium Fruit Rot,Pythium Fruit Rot,1.0,43.34,46.23,89.57,Pythium Fruit Rot,0.78,success,2007,3301.46,Pythium Fruit Rot,0.93,success,2087,2126.77

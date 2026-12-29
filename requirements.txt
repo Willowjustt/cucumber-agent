@@ -1,0 +1,16 @@
+# === 原模型依赖（不得升级）===
+torch==2.14.0+cpu
+torchvision==0.29.0+cpu
+ultralytics==8.4.150
+Pillow==12.3.0
+numpy==2.4.6
+opencv-python==5.0.0.93
+PyYAML==6.0.3
+
+# === Agent 应用新增依赖 ===
+fastapi==0.162.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+jieba==0.42.1
+openai==3.41.0
+httpx==0.28.1

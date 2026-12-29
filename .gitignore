@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+uploads/
+*.db
+legacy_model/program/runtime/
+legacy_model/verification/runtime/
+.env.*
+!.env.example
+*.db-*
+*.sqlite*
+*.log
+*.pyo
+exports/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>对照实验汇总 — 青叶Agent</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Microsoft YaHei", sans-serif; background: #f5f5f5; padding: 20px; }
+.container { max-width: 1100px; margin: 0 auto; background: #fff; border-radius: 8px; padding: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+h1 { color: #1a1a1a; font-size: 24px; margin-bottom: 5px; }
+.subtitle { color: #666; font-size: 14px; margin-bottom: 25px; }
+h2 { color: #333; font-size: 18px; margin: 25px 0 12px; border-left: 4px solid #2196F3; padding-left: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+th, td { padding: 10px 12px; text-align: center; border: 1px solid #ddd; font-size: 14px; }
+th { background: #f0f7ff; color: #333; font-weight: 600; }
+tr:nth-child(even) td { background: #fafafa; }
+.best { color: #2e7d32; font-weight: 700; }
+.bad { color: #c62828; }
+.summary-cards { display: flex; gap: 15px; margin-bottom: 25px; }
+.card { flex: 1; background: #f8f9fa; border-radius: 6px; padding: 15px; text-align: center; border-top: 3px solid #ddd; }
+.card.a { border-top-color: #4CAF50; }
+.card.b { border-top-color: #FF9800; }
+.card.c { border-top-color: #2196F3; }
+.card-label { font-size: 13px; color: #666; margin-bottom: 5px; }
+.card-value { font-size: 28px; font-weight: 700; }
+.card-detail { font-size: 12px; color: #999; margin-top: 3px; }
+.note { background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 4px; padding: 12px 15px; font-size: 13px; color: #856404; margin: 15px 0; }
+.pair-table td:first-child { text-align: left; }
+.footer { margin-top: 25px; padding-top: 15px; border-top: 1px solid #eee; font-size: 12px; color: #999; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>黄瓜病害视觉识别对照实验汇总</h1>
+<p class="subtitle">191张全量测试集 · 2026-11-02 · CrossLevel480 vs DeepSeek视觉API</p>
+
+<div class="summary-cards">
+<div class="card a">
+<div class="card-label">A组：本地模型</div>
+<div class="card-value" style="color:#4CAF50">92.15%</div>
+<div class="card-detail">CrossLevel480 · 176/191正确 · 0次失败</div>
+</div>
+<div class="card b">
+<div class="card-label">B组：纯视觉API</div>
+<div class="card-value" style="color:#FF9800">65.45%</div>
+<div class="card-detail">deepseek-flash · 125/191正确 · 5次解析失败</div>
+</div>
+<div class="card c">
+<div class="card-label">C组：视觉+本地参考</div>
+<div class="card-value" style="color:#2196F3">89.53%</div>
+<div class="card-detail">deepseek-flash · 171/191正确 · 3次解析失败</div>
+</div>
+</div>
+
+<h2>结果汇总</h2>
+<table>
+<tr><th>组别</th><th>模型</th><th>准确率</th><th>Macro-F1</th><th>正确/总数</th><th>解析失败</th></tr>
+<tr><td>A</td><td>CrossLevel480（本地）</td><td class="best">0.9215</td><td class="best">0.9210</td><td>176/191</td><td>0</td></tr>
+<tr><td>B</td><td>deepseek-flash（纯视觉）</td><td class="bad">0.6545</td><td class="bad">0.6381</td><td>125/191</td><td class="bad">5</td></tr>
+<tr><td>C</td><td>deepseek-flash（视觉+A参考）</td><td>0.8953</td><td>0.9007</td><td>171/191</td><td>3</td></tr>
+</table>
+
+<h2>各类别 F1 对比</h2>
+<table>
+<tr><th>类别</th><th>A组 F1</th><th>B组 F1</th><th>C组 F1</th></tr>
+<tr><td>Anthracnose 炭疽病</td><td>0.8636</td><td class="bad">0.3030</td><td>0.8372</td></tr>
+<tr><td>Bacterial Wilt 细菌性枯萎</td><td>0.9167</td><td>0.6286</td><td>0.9130</td></tr>
+<tr><td>Belly Rot 蔓枯病</td><td>0.9412</td><td>0.7805</td><td>0.9600</td></tr>
+<tr><td>Downy Mildew 霜霉病</td><td>0.8889</td><td class="bad">0.4792</td><td>0.8235</td></tr>
+<tr><td>Fresh Cucumber 新鲜黄瓜</td><td>0.9787</td><td>0.9600</td><td>1.0000</td></tr>
+<tr><td>Fresh Leaf 健康叶片</td><td>0.9020</td><td>0.8980</td><td>0.9600</td></tr>
+<tr><td>Gummy Stem Blight 蔓枯病</td><td>0.9200</td><td class="bad">0.0769</td><td>0.7556</td></tr>
+<tr><td>Pythium Fruit Rot 疫霉果腐</td><td>0.9565</td><td>0.9787</td><td>0.9565</td></tr>
+</table>
+
+<h2>配对错误分析</h2>
+<table class="pair-table">
+<tr><th>分析项</th><th>数量</th><th>说明</th></tr>
+<tr><td>C纠正A（A错且C对）</td><td>3</td><td>视觉API纠正了本地模型的错误</td></tr>
+<tr><td>C错分新增（A对但C错）</td><td class="bad">5</td><td>本地模型对但视觉API给出错误分类</td></tr>
+<tr><td>C无有效结果新增</td><td class="bad">3</td><td>本地模型对但视觉API解析失败</td></tr>
+<tr><td>C端到端净纠错</td><td class="bad">−5</td><td>引入错误多于纠正，净效果为负</td></tr>
+</table>
+
+<h2>耗时与成本</h2>
+<table>
+<tr><th>组别</th><th>平均耗时</th><th>总Token</th></tr>
+<tr><td>A（本地推理）</td><td class="best">106ms</td><td>—</td></tr>
+<tr><td>B（API请求）</td><td>4953ms</td><td>439,805</td></tr>
+<tr><td>C（API请求）</td><td>3245ms</td><td>424,302</td></tr>
+</table>
+
+<div class="note">
+<strong>结论：</strong>本地模型在准确率（92.15% > 89.53% > 65.45%）、速度（106ms vs 4953ms vs 3245ms）、成本三方面均优于视觉API。C组引入A组概率后净纠错为−5，说明A组错误概率可能误导视觉模型。<strong>决定保留CrossLevel480为默认分类入口。</strong>
+</div>
+
+<div class="footer">
+实验代码：experiment/ · 报告：experiment/output/report.md · 样本：191张全量测试集
+</div>
+</div>
+</body>
+</html>

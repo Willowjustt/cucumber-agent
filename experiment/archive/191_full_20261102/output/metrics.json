@@ -1,0 +1,560 @@
+{
+  "classes": [
+    "Anthracnose",
+    "Bacterial Wilt",
+    "Belly Rot",
+    "Downy Mildew",
+    "Fresh Cucumber",
+    "Fresh Leaf",
+    "Gummy Stem Blight",
+    "Pythium Fruit Rot"
+  ],
+  "sample_count": 191,
+  "groups": {
+    "A": {
+      "accuracy": 0.9215,
+      "macro_f1": 0.921,
+      "per_class": {
+        "Anthracnose": {
+          "precision": 0.9048,
+          "recall": 0.8261,
+          "f1": 0.8636,
+          "tp": 19,
+          "fp": 2,
+          "fn": 4
+        },
+        "Bacterial Wilt": {
+          "precision": 0.9167,
+          "recall": 0.9167,
+          "f1": 0.9167,
+          "tp": 22,
+          "fp": 2,
+          "fn": 2
+        },
+        "Belly Rot": {
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "tp": 24,
+          "fp": 3,
+          "fn": 0
+        },
+        "Downy Mildew": {
+          "precision": 0.9524,
+          "recall": 0.8333,
+          "f1": 0.8889,
+          "tp": 20,
+          "fp": 1,
+          "fn": 4
+        },
+        "Fresh Cucumber": {
+          "precision": 1.0,
+          "recall": 0.9583,
+          "f1": 0.9787,
+          "tp": 23,
+          "fp": 0,
+          "fn": 1
+        },
+        "Fresh Leaf": {
+          "precision": 0.8519,
+          "recall": 0.9583,
+          "f1": 0.902,
+          "tp": 23,
+          "fp": 4,
+          "fn": 1
+        },
+        "Gummy Stem Blight": {
+          "precision": 0.8846,
+          "recall": 0.9583,
+          "f1": 0.92,
+          "tp": 23,
+          "fp": 3,
+          "fn": 1
+        },
+        "Pythium Fruit Rot": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "tp": 22,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "confusion_matrix": {
+        "Anthracnose": {
+          "Anthracnose": 19,
+          "Bacterial Wilt": 1,
+          "Belly Rot": 0,
+          "Downy Mildew": 1,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 2,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Bacterial Wilt": {
+          "Anthracnose": 1,
+          "Bacterial Wilt": 22,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 1,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Belly Rot": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 24,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Downy Mildew": {
+          "Anthracnose": 1,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 20,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 3,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Cucumber": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 1,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 23,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Leaf": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 1,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 23,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Gummy Stem Blight": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 1,
+          "Gummy Stem Blight": 23,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Pythium Fruit Rot": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 2,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 22,
+          "__unclassified__": 0
+        },
+        "__unclassified__": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        }
+      },
+      "status_counts": {
+        "success": 191
+      },
+      "correct": 176,
+      "total": 191
+    },
+    "B": {
+      "accuracy": 0.6545,
+      "macro_f1": 0.6381,
+      "per_class": {
+        "Anthracnose": {
+          "precision": 0.5,
+          "recall": 0.2174,
+          "f1": 0.303,
+          "tp": 5,
+          "fp": 5,
+          "fn": 18
+        },
+        "Bacterial Wilt": {
+          "precision": 1.0,
+          "recall": 0.4583,
+          "f1": 0.6286,
+          "tp": 11,
+          "fp": 0,
+          "fn": 13
+        },
+        "Belly Rot": {
+          "precision": 0.9412,
+          "recall": 0.6667,
+          "f1": 0.7805,
+          "tp": 16,
+          "fp": 1,
+          "fn": 8
+        },
+        "Downy Mildew": {
+          "precision": 0.3194,
+          "recall": 0.9583,
+          "f1": 0.4792,
+          "tp": 23,
+          "fp": 49,
+          "fn": 1
+        },
+        "Fresh Cucumber": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "tp": 24,
+          "fp": 2,
+          "fn": 0
+        },
+        "Fresh Leaf": {
+          "precision": 0.88,
+          "recall": 0.9167,
+          "f1": 0.898,
+          "tp": 22,
+          "fp": 3,
+          "fn": 2
+        },
+        "Gummy Stem Blight": {
+          "precision": 0.5,
+          "recall": 0.0417,
+          "f1": 0.0769,
+          "tp": 1,
+          "fp": 1,
+          "fn": 23
+        },
+        "Pythium Fruit Rot": {
+          "precision": 1.0,
+          "recall": 0.9583,
+          "f1": 0.9787,
+          "tp": 23,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "confusion_matrix": {
+        "Anthracnose": {
+          "Anthracnose": 5,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 15,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 3,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Bacterial Wilt": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 11,
+          "Belly Rot": 0,
+          "Downy Mildew": 9,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 1,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 3
+        },
+        "Belly Rot": {
+          "Anthracnose": 4,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 16,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 2,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 2
+        },
+        "Downy Mildew": {
+          "Anthracnose": 1,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 23,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Cucumber": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 24,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Leaf": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 2,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 22,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Gummy Stem Blight": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 23,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 1,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Pythium Fruit Rot": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 1,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 23,
+          "__unclassified__": 0
+        },
+        "__unclassified__": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        }
+      },
+      "status_counts": {
+        "success": 186,
+        "parse_error": 5
+      },
+      "correct": 125,
+      "total": 191
+    },
+    "C": {
+      "accuracy": 0.8953,
+      "macro_f1": 0.9007,
+      "per_class": {
+        "Anthracnose": {
+          "precision": 0.9,
+          "recall": 0.7826,
+          "f1": 0.8372,
+          "tp": 18,
+          "fp": 2,
+          "fn": 5
+        },
+        "Bacterial Wilt": {
+          "precision": 0.9545,
+          "recall": 0.875,
+          "f1": 0.913,
+          "tp": 21,
+          "fp": 1,
+          "fn": 3
+        },
+        "Belly Rot": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "tp": 24,
+          "fp": 2,
+          "fn": 0
+        },
+        "Downy Mildew": {
+          "precision": 0.7778,
+          "recall": 0.875,
+          "f1": 0.8235,
+          "tp": 21,
+          "fp": 6,
+          "fn": 3
+        },
+        "Fresh Cucumber": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0
+        },
+        "Fresh Leaf": {
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "tp": 24,
+          "fp": 2,
+          "fn": 0
+        },
+        "Gummy Stem Blight": {
+          "precision": 0.8095,
+          "recall": 0.7083,
+          "f1": 0.7556,
+          "tp": 17,
+          "fp": 4,
+          "fn": 7
+        },
+        "Pythium Fruit Rot": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "tp": 22,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "confusion_matrix": {
+        "Anthracnose": {
+          "Anthracnose": 18,
+          "Bacterial Wilt": 1,
+          "Belly Rot": 0,
+          "Downy Mildew": 2,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 2,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Bacterial Wilt": {
+          "Anthracnose": 1,
+          "Bacterial Wilt": 21,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 2,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Belly Rot": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 24,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Downy Mildew": {
+          "Anthracnose": 1,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 21,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 2,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Cucumber": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 24,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Fresh Leaf": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 24,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        },
+        "Gummy Stem Blight": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 4,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 17,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 3
+        },
+        "Pythium Fruit Rot": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 2,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 22,
+          "__unclassified__": 0
+        },
+        "__unclassified__": {
+          "Anthracnose": 0,
+          "Bacterial Wilt": 0,
+          "Belly Rot": 0,
+          "Downy Mildew": 0,
+          "Fresh Cucumber": 0,
+          "Fresh Leaf": 0,
+          "Gummy Stem Blight": 0,
+          "Pythium Fruit Rot": 0,
+          "__unclassified__": 0
+        }
+      },
+      "status_counts": {
+        "success": 188,
+        "parse_error": 3
+      },
+      "correct": 171,
+      "total": 191
+    }
+  },
+  "paired_analysis": {
+    "a_wrong_b_right": 8,
+    "a_right_b_wrong": 59,
+    "c_corrected_a": 3,
+    "c_introduced_error": 8,
+    "c_net_correction": -5
+  },
+  "usage": {
+    "b_total_tokens": 439805,
+    "c_total_tokens": 424302,
+    "b_total_ms": 945937.0,
+    "c_total_ms": 619865.0,
+    "b_avg_ms": 4952.5,
+    "c_avg_ms": 3245.4
+  }
+}

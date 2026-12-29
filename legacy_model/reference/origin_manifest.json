@@ -1,0 +1,97 @@
+[
+  {
+    "file": "legacy_model/source/cucumber_crosslevel_modules.py",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\cucumber_crosslevel_modules.py",
+    "sha256": "52b865913e5cd098403f44b34baf5b91a41b6b0f564e9684382f0532ceb1931d"
+  },
+  {
+    "file": "legacy_model/model/best.pt",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\weights\\best.pt",
+    "sha256": "a212ebe3819da6ff2a799c0c7b81b7cda9589b8fae9c299cf776b77adc15b1a0"
+  },
+  {
+    "file": "legacy_model/reference/train_cucumber_crosslevel.py",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\train_cucumber_crosslevel.py",
+    "sha256": "6a2e708af11dbf4a70e1ba55da180264a4e9183cf9cd0b1bc2fe671556dc2ce7"
+  },
+  {
+    "file": "legacy_model/reference/args.yaml",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\args.yaml",
+    "sha256": "1acf8bea720cb6ba443828564850b3ecc999bfe4019640c3a117f078ae893caa"
+  },
+  {
+    "file": "legacy_model/reference/environment.json",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\environment.json",
+    "sha256": "8cfd0aa25f47122995c96d35f84e9f90da97cd559a8d214f2f7cdb61336b1fad"
+  },
+  {
+    "file": "legacy_model/reference/results.csv",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\results.csv",
+    "sha256": "01c454b9a10ddffff199fc31e0f8c89d3873f7aeb8d425a06733f8ef03230614"
+  },
+  {
+    "file": "legacy_model/reference/model_structure.txt",
+    "source": "D:\\cucumber_yolo_project\\runs_classification\\crosslevel_p3_p5_480_seed44_20261001_220030_987461\\model_structure.txt",
+    "sha256": "07a9afedb943a0818f44b204830ede6a130fe0ec89b711482d7522bf9172f0d3"
+  },
+  {
+    "file": "legacy_model/reference/validate_submission.py",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\source\\validate.py",
+    "sha256": "13d450b59cf26d8b443255656a3627ff4c79a5bf042d89ce4d3b8d8b7d0d473c"
+  },
+  {
+    "file": "legacy_model/program/demo_server.py",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\demo_server.py",
+    "sha256": "29df26a63a3644fc1f93a3d9940c0ee1a136e4f9215de88d31f2d74fc3519198"
+  },
+  {
+    "file": "legacy_model/program/demo_metadata.json",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\demo_metadata.json",
+    "sha256": "0e4e59f9003dc68226dd5b0ee1be125e3bedf49dd9cb389d9a7e82b40362c5ec"
+  },
+  {
+    "file": "legacy_model/program/demo.html",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\demo.html",
+    "sha256": "fa9b773d25c2fab5a9ebed85a7a43023063dbc2ce430e6ef48d11ce64b1f0adb"
+  },
+  {
+    "file": "legacy_model/program/start_demo.cmd",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\start_demo.cmd",
+    "sha256": "21ddb4754cba520b8d783a34fb1ce0d20947dc6fe0d715f30eff1e4b6d06a1b6"
+  },
+  {
+    "file": "legacy_model/program/assets/sample_0.jpg",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\assets\\sample_0.jpg",
+    "sha256": "f09ddae546283787a1e54d369246d7578df6693fb9b5ae6af5aa9617e60d66f7"
+  },
+  {
+    "file": "legacy_model/program/assets/sample_1.jpg",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\assets\\sample_1.jpg",
+    "sha256": "e45a0cd19f4f83a44c24954d0d1fd8571749ae211c5f2c6e6885675489a1726d"
+  },
+  {
+    "file": "legacy_model/program/assets/sample_2.jpg",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\program\\assets\\sample_2.jpg",
+    "sha256": "86d823e1855508ff45719db03a30df03836e2d3a8ddc92d72868ed2a09f8af1c"
+  },
+  {
+    "file": "legacy_model/data/classes.json",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\data\\classes.json",
+    "sha256": "b9a2a554ec2fa1809e86f0c2ab235516e47a5a1527773d462e338ccd7c66d996"
+  },
+  {
+    "file": "legacy_model/data/split_manifest.csv",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\data\\split_manifest.csv",
+    "sha256": "e2cb24dfa5d989a57baf8cb87258a9c560dd65ed547eba48ea11da1a02f38c15"
+  },
+  {
+    "file": "legacy_model/requirements.txt",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\requirements.txt",
+    "sha256": "5adae0728eb15d91b15acae52c1fefbbb81cfa1f078e978ecd80fd3c1f4b75cf"
+  },
+  {
+    "file": "legacy_model/model/model_info.json",
+    "source": "%USERPROFILE%\\Documents\\Codex\\2026-10-04\\imgsz-imgsz-480-93-23-93\\outputs\\AIC提交精简版_20261024\\配套材料\\model\\model_info.json",
+    "sha256": "bac2f91cdc44593cf30fc620b6bfe056798592ceaf05300dc93f0703ef373ccf"
+  }
+]

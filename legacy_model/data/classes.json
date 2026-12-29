@@ -1,0 +1,64 @@
+{
+  "classes": [
+    "Anthracnose",
+    "Bacterial Wilt",
+    "Belly Rot",
+    "Downy Mildew",
+    "Fresh Cucumber",
+    "Fresh Leaf",
+    "Gummy Stem Blight",
+    "Pythium Fruit Rot"
+  ],
+  "chinese": {
+    "Anthracnose": "炭疽病",
+    "Bacterial Wilt": "细菌性萎蔫病",
+    "Belly Rot": "腹腐病",
+    "Downy Mildew": "霜霉病",
+    "Fresh Cucumber": "健康黄瓜",
+    "Fresh Leaf": "健康叶片",
+    "Gummy Stem Blight": "蔓枯病",
+    "Pythium Fruit Rot": "腐霉果腐病"
+  },
+  "counts": {
+    "Anthracnose": {
+      "train": 110,
+      "val": 24,
+      "test": 23
+    },
+    "Bacterial Wilt": {
+      "train": 111,
+      "val": 24,
+      "test": 24
+    },
+    "Belly Rot": {
+      "train": 112,
+      "val": 24,
+      "test": 24
+    },
+    "Downy Mildew": {
+      "train": 112,
+      "val": 24,
+      "test": 24
+    },
+    "Fresh Cucumber": {
+      "train": 112,
+      "val": 24,
+      "test": 24
+    },
+    "Fresh Leaf": {
+      "train": 112,
+      "val": 24,
+      "test": 24
+    },
+    "Gummy Stem Blight": {
+      "train": 111,
+      "val": 24,
+      "test": 24
+    },
+    "Pythium Fruit Rot": {
+      "train": 112,
+      "val": 24,
+      "test": 24
+    }
+  }
+}
